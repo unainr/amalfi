@@ -1,0 +1,6 @@
+{
+  "name": "Ferrari Amalfi Showcase",
+  "description": "Cinematic scroll-scrubbed Ferrari Amalfi showcase featuring the GSAP HeroScrub component, finish configurator, technical specifications, and private allocation inquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
